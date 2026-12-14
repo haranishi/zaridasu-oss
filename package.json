@@ -112,9 +112,9 @@
     "vite": "^8.3.8",
     "vitest": "^5.1.1",
     "vitest-axe": "^0.1.0",
-    "wrangler": "4.166.0",
+    "wrangler": "4.173.1",
     "@cloudflare/workers-types": "5.20261121.1",
-    "miniflare": "5.20261113.0-beta"
+    "miniflare": "5.20261208.1"
   },
   "overrides": {
     "sharp": "^0.35.3",
@@ -130,6 +130,9 @@
     },
     "@node-minify/utils": {
       "fast-glob": "file:./tools/node-minify-glob"
+    },
+    "@node-minify/terser": {
+      "terser": "5.51.4"
     }
   }
 }
